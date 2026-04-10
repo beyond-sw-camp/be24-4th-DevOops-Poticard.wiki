@@ -7,7 +7,8 @@
 
 ## 📑 목차
 
-### 1. ⚙️ [시스템 아키텍처](https://github.com/beyond-sw-camp/be24-3rd-DevOops-Poticard/wiki/System-Architecture)
+### 1. ⚙️ [시스템 아키텍처]
+<img src="https://github.com/user-attachments/assets/0747a0f1-9993-4f7a-aad1-1704d14dd82b" width="100%" alt="시스템 아키텍처">
 > 전체 서비스의 인프라 구조와 데이터 흐름, 기술 스택의 유기적 연결을 확인합니다.
 
 ---
