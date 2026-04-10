@@ -8,8 +8,8 @@
 ## 📑 목차
 
 ### 1. ⚙️ [시스템 아키텍처]
-<img src="https://github.com/user-attachments/assets/0747a0f1-9993-4f7a-aad1-1704d14dd82b" width="100%" alt="시스템 아키텍처">
-> 전체 서비스의 인프라 구조와 데이터 흐름, 기술 스택의 유기적 연결을 확인합니다.
+> 전체 서비스의 인프라 구조와 데이터 흐름, 기술 스택의 유기적 연결을 확인합니다
+<img src="https://github.com/user-attachments/assets/9e3de587-6c17-4047-a3c0-4da91cfbb964" width="100%" alt="시스템 아키텍처 상세">
 
 ---
 
